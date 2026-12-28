@@ -8,43 +8,23 @@
     "badge": "برعاية",
     "title": "عنوان الإعلان",
     "description": "وصف مختصر للإعلان.",
-    "poster_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/ads/posters/ar/ad_1.webp",
+    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_1.webp",
     "poster_link": "https://example.com/ar",
     "buttons": [
-      {
-        "id": "btn_1",
-        "image_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/ads/buttons/ar/ad_1_btn_1.png",
-        "url": "https://example.com/ar/1"
-      },
-      {
-        "id": "btn_2",
-        "image_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/ads/buttons/ar/ad_1_btn_2.png",
-        "url": "https://example.com/ar/2"
-      },
-      {
-        "id": "btn_3",
-        "image_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/ads/buttons/ar/ad_1_btn_3.png",
-        "url": "https://example.com/ar/3"
-      }
+      { "id": "btn_1", "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_1.png", "url": "https://example.com/ar/1" },
+      { "id": "btn_2", "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_2.png", "url": "https://example.com/ar/2" },
+      { "id": "btn_3", "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_3.png", "url": "https://example.com/ar/3" }
     ]
   },
   "en": {
     "badge": "Sponsored",
     "title": "Ad Title",
     "description": "Short ad description.",
-    "poster_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/ads/posters/en/ad_1.webp",
+    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/en/ad_1.webp",
     "poster_link": "https://example.com/en",
     "buttons": [
-      {
-        "id": "btn_1",
-        "image_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/ads/buttons/en/ad_1_btn_1.png",
-        "url": "https://example.com/en/1"
-      },
-      {
-        "id": "btn_2",
-        "image_url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/ads/buttons/en/ad_1_btn_2.png",
-        "url": "https://example.com/en/2"
-      }
+      { "id": "btn_1", "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/en/ad_1_btn_1.png", "url": "https://example.com/en/1" },
+      { "id": "btn_2", "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/en/ad_1_btn_2.png", "url": "https://example.com/en/2" }
     ]
   }
 }
