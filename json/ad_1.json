@@ -14,17 +14,17 @@
       {
         "id": "btn_1",
         "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_1.png",
-        "url": "https://example.com/ar/1"
+        "url": "https://t.me/username"
       },
       {
         "id": "btn_2",
         "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_2.png",
-        "url": "https://example.com/ar/2"
+        "url": "https://instagram.com/username"
       },
       {
         "id": "btn_3",
         "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_3.png",
-        "url": "https://example.com/ar/3"
+        "url": "https://www.tiktok.com/@username"
       }
     ]
   },
