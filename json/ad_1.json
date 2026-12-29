@@ -8,7 +8,7 @@
     "badge": "حمزمزز",
     "title": "عنوان الإعلان",
     "description": "وصف مختصر للإعلان.",
-    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_1.jpg",
+    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_1.gif",
     "poster_link": "https://example.com/ar",
     "buttons": [
       {
@@ -23,7 +23,7 @@
       },
       {
         "id": "btn_3",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/whatsapp_sq.png",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_3.gif",
         "url": "https://wa.me/9647XXXXXXXXX"
       }
     ]
