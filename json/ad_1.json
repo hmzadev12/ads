@@ -1,11 +1,11 @@
 {
   "id": "ad_1",
   "version": 1,
-  "active": true,
+  "active": false,
   "expires_at": "2027-12-31T23:59:59Z",
   "auto_rotate_seconds": 6,
   "ar": {
-    "badge": "حمزه",
+    "badge": "جاسم",
     "title": "عنوان الإعلان",
     "description": "وصف مختصر للإعلان.",
     "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_1.webp",
