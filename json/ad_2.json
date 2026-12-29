@@ -33,16 +33,6 @@
         "id": "btn_3",
         "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/whatsapp.png",
         "url": "https://wa.me/9647XXXXXXXXX"
-      },
-      {
-        "id": "btn_4",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/tiktok.png",
-        "url": "https://www.tiktok.com/@username"
-      },
-      {
-        "id": "btn_5",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/website.png",
-        "url": "https://example.com"
       }
     ]
   }
