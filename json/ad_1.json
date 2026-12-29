@@ -13,17 +13,17 @@
     "buttons": [
       {
         "id": "btn_1",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/telegram.png",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/telegram_sq.png",
         "url": "https://t.me/username"
       },
       {
         "id": "btn_2",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/instagram.png",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/instagram_sq.png",
         "url": "https://instagram.com/username"
       },
       {
         "id": "btn_3",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/whatsapp.png",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/whatsapp_sq.png",
         "url": "https://wa.me/9647XXXXXXXXX"
       }
     ]
@@ -37,18 +37,18 @@
     "buttons": [
       {
         "id": "btn_1",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/whatsapp.png",
-        "url": "https://wa.me/9647XXXXXXXXX"
-      },
-      {
-        "id": "btn_2",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/tiktok.png",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/tiktok_sq.png",
         "url": "https://www.tiktok.com/@username"
       },
       {
-        "id": "btn_3",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/website.png",
+        "id": "btn_2",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/website_sq.png",
         "url": "https://example.com"
+      },
+      {
+        "id": "btn_3",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/telegram_sq.png",
+        "url": "https://t.me/username"
       }
     ]
   }
