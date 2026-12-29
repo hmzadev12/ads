@@ -1,9 +1,9 @@
 {
   "id": "ad_1",
-  "version": 3,
+  "version": 4,
   "active": true,
   "expires_at": "2027-12-31T23:59:59Z",
-  "auto_rotate_seconds": 1,
+  "auto_rotate_seconds": 3,
   "ar": {
     "badge": "1ثانيهجاسم",
     "title": "عنوان الإعلان",
