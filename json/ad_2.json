@@ -1,23 +1,50 @@
 {
-  "id": "ad_2",
+  "id": "ad_1",
   "version": 1,
   "active": true,
   "expires_at": "2027-12-31T23:59:59Z",
   "auto_rotate_seconds": 6,
   "ar": {
-    "badge": "برعاية",
-    "title": "",
-    "description": "",
-    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_2.webp",
-    "poster_link": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_1.png",
-    "buttons": []
+    "badge": "جاسم",
+    "title": "عنوان الإعلان",
+    "description": "وصف مختصر للإعلان.",
+    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_1.webp",
+    "poster_link": "https://example.com/ar",
+    "buttons": [
+      {
+        "id": "btn_1",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_1.png",
+        "url": "https://example.com/ar/1"
+      },
+      {
+        "id": "btn_2",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_2.png",
+        "url": "https://example.com/ar/2"
+      },
+      {
+        "id": "btn_3",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/ar/ad_1_btn_3.png",
+        "url": "https://example.com/ar/3"
+      }
+    ]
   },
   "en": {
     "badge": "Sponsored",
-    "title": "",
-    "description": "",
-    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/en/ad_2.webp",
-    "poster_link": "",
-    "buttons": []
+    "title": "Ad Title",
+    "description": "Short ad description.",
+    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/en/ad_1.webp",
+    "poster_link": "https://example.com/en",
+    "buttons": [
+      {
+        "id": "btn_1",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/en/ad_1_btn_1.png",
+        "url": "https://example.com/en/1"
+      },
+      {
+        "id": "btn_2",
+        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/buttons/en/ad_1_btn_2.png",
+        "url": "https://example.com/en/2"
+      }
+    ]
   }
 }
