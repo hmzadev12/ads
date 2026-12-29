@@ -1,6 +1,6 @@
 {
-  "id": "ad_1",
-  "version": 1,
+  "id": "ad_2",
+  "version": 2,
   "active": true,
   "expires_at": "2027-12-31T23:59:59Z",
   "auto_rotate_seconds": 6,
