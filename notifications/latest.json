@@ -5,7 +5,7 @@
       "id": 10,
       "active": true,
       "created_at": "2026-12-30T23:21:29Z",
-      "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/10.jpg",
+      "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/10.png",
       "ar": {
         "button": "اا ما",
         "label": "كتزكزه",
@@ -19,7 +19,7 @@
         "body": "ل. ماما"
       },
       "url": "",
-      "image_shape": "wide",
+      "image_shape": "tall",
       "buttons": []
     },
     {
