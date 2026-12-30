@@ -26,7 +26,7 @@
       "id": 9,
       "active": true,
       "created_at": "2026-12-30T14:46:16Z",
-      "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/9.png",
+      "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/9.jpg",
       "ar": {
         "button": "زلت",
         "label": "اعلام",
@@ -40,7 +40,7 @@
         "body": "لنناذ"
       },
       "url": "",
-      "image_shape": "wide",
+      "image_shape": "tall",
       "buttons": []
     },
     {
