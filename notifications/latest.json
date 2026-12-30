@@ -3,7 +3,7 @@
   "notifications": [
     {
       "id": 8,
-      "active": false,
+      "active": true,
       "created_at": "2026-12-30T14:18:23Z",
       "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/8.png",
       "ar": {
