@@ -25,6 +25,11 @@
           "id": "btn_1",
           "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/whatsapp_sq.png",
           "url": "https://wa.me/9647XXXXXXXXX"
+        },
+        {
+          "id": "btn_2",
+          "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/telegram_sq.png",
+          "url": "https://t.me/username"
         }
       ]
     }
