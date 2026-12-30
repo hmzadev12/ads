@@ -1,6 +1,6 @@
 {
   "id": "ad_1",
-  "version": 2,
+  "version": 3,
   "active": true,
   "shade": false,
   "expires_at": "2027-12-31T23:59:59Z",
@@ -14,16 +14,11 @@
     "buttons": [
       {
         "id": "btn_1",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/telegram_sq.png",
-        "url": "https://t.me/username"
-      },
-      {
-        "id": "btn_2",
         "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/instagram_sq.png",
         "url": "https://instagram.com/username"
       },
       {
-        "id": "btn_3",
+        "id": "btn_2",
         "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/website_sq.png",
         "url": "https://example.com"
       }
