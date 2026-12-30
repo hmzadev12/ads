@@ -19,7 +19,7 @@
         "body": "M vm kg"
       },
       "url": "",
-      "image_shape": "wide",
+      "image_shape": "tall",
       "buttons": [
         {
           "id": "btn_1",
