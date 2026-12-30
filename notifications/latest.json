@@ -1,20 +1,4 @@
 {
   "last_id": 1,
-  "notifications": [
-    {
-      "id": 1,
-      "active": true,
-      "created_at": "2026-12-30T07:43:05Z",
-      "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/1.png",
-      "ar": {
-        "title": "مرحبا",
-        "body": "شلونكم شخباركم"
-      },
-      "en": {
-        "title": "Hi",
-        "body": "Helo"
-      },
-      "url": "https://hmzadev12.github.io/tema-ads-engine/?v=3%5D(https://hmzadev12.github.io/tema-ads-engine/?v=3"
-    }
-  ]
+  "notifications": []
 }
