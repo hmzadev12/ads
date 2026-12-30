@@ -4,7 +4,7 @@
   "active": true,
   "shade": false,
   "expires_at": "2027-12-31T23:59:59Z",
-  "auto_rotate_seconds": 6,
+  "auto_rotate_seconds": 40,
   "ar": {
     "badge": "اعلان",
     "title": "",
