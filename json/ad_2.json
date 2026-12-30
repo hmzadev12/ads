@@ -1,7 +1,8 @@
 {
   "id": "ad_2",
-  "version": 2,
+  "version": 3,
   "active": true,
+  "shade": false,
   "expires_at": "2027-12-31T23:59:59Z",
   "auto_rotate_seconds": 6,
   "ar": {
@@ -10,23 +11,7 @@
     "description": "ايات و رسل بالمدرسه ",
     "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_2.jpg",
     "poster_link": "",
-    "buttons": [
-      {
-        "id": "btn_1",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/tiktok_sq.png",
-        "url": "https://www.tiktok.com/@username"
-      },
-      {
-        "id": "btn_2",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/tiktok_sq.png",
-        "url": "https://www.tiktok.com/@username"
-      },
-      {
-        "id": "btn_3",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/instagram_sq.png",
-        "url": "https://instagram.com/username"
-      }
-    ]
+    "buttons": []
   },
   "en": {
     "badge": "Sponsored",
@@ -34,22 +19,6 @@
     "description": "Jjhjjttkrkrntjrn",
     "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/en/ad_2.jpg",
     "poster_link": "",
-    "buttons": [
-      {
-        "id": "btn_1",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/telegram_sq.png",
-        "url": "https://t.me/username"
-      },
-      {
-        "id": "btn_2",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/instagram_sq.png",
-        "url": "https://instagram.com/username"
-      },
-      {
-        "id": "btn_3",
-        "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/website_sq.png",
-        "url": "https://example.com"
-      }
-    ]
+    "buttons": []
   }
 }
