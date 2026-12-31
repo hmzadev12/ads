@@ -24,7 +24,7 @@
     },
     {
       "id": 11,
-      "active": false,
+      "active": true,
       "created_at": "2026-12-31T01:07:32Z",
       "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/11.jpg",
       "ar": {
