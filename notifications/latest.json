@@ -2,27 +2,6 @@
   "last_id": 10,
   "notifications": [
     {
-      "id": 10,
-      "active": true,
-      "created_at": "2026-12-30T23:21:29Z",
-      "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/10.png",
-      "ar": {
-        "button": "اا ما",
-        "label": "",
-        "title": "مرحبا",
-        "body": "امالم"
-      },
-      "en": {
-        "button": "لم م",
-        "label": "لما ماذ",
-        "title": "مف ف",
-        "body": "ل. ماما"
-      },
-      "url": "",
-      "image_shape": "tall",
-      "buttons": []
-    },
-    {
       "id": 9,
       "active": true,
       "created_at": "2026-12-30T14:46:16Z",
