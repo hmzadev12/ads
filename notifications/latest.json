@@ -1,32 +1,4 @@
 {
   "last_id": 10,
-  "notifications": [
-    {
-      "id": 8,
-      "active": true,
-      "created_at": "2026-12-30T14:18:23Z",
-      "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/notifications/images/8.png",
-      "ar": {
-        "button": "فتح",
-        "label": "اعلن",
-        "title": "ماذاخاذ",
-        "body": "مل ذملذ"
-      },
-      "en": {
-        "button": "Gigjh",
-        "label": "خهه",
-        "title": "Jfk",
-        "body": "M vm kg"
-      },
-      "url": "",
-      "image_shape": "tall",
-      "buttons": [
-        {
-          "id": "btn_1",
-          "image_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/icons/telegram_sq.png",
-          "url": "https://t.me/username"
-        }
-      ]
-    }
-  ]
+  "notifications": []
 }
