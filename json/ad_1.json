@@ -1,6 +1,6 @@
 {
   "id": "ad_1",
-  "version": 1,
+  "version": 2,
   "active": true,
   "shade": false,
   "expires_at": "2027-12-31T23:59:59Z",
@@ -9,7 +9,7 @@
     "badge": "تواصل معنا",
     "title": "",
     "description": "",
-    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_1_1798835707379.jpg",
+    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/ar/ad_1_1798917156119.jpg",
     "poster_link": "",
     "buttons": [
       {
@@ -28,7 +28,7 @@
     "badge": "Contact us",
     "title": "",
     "description": "",
-    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/en/ad_1_1798835707379.jpg",
+    "poster_url": "https://raw.githubusercontent.com/hmzadev12/ads/main/posters/en/ad_1_1798917156119.jpg",
     "poster_link": "",
     "buttons": [
       {
